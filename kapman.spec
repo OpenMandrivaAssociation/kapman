@@ -30,6 +30,7 @@ BuildRequires:	cmake(KF6ConfigWidgets)
 BuildRequires:	cmake(KF6XmlGui)
 BuildRequires:	cmake(KF6KIO)
 BuildRequires:	cmake(KF6DocTools)
+BuildRequires:	cmake(KF6IconThemes)
 BuildRequires:	cmake(KDEGames6)
 BuildSystem:	cmake
 BuildOption:	-DBUILD_PYTHON_BINDINGS:BOOL=OFF
